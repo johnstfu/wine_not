@@ -1,0 +1,13 @@
+# Kafka
+kafka-python==2.0.2
+
+# Snowflake
+snowflake-connector-python==3.7.0
+
+# Streamlit Dashboard
+streamlit==1.31.0
+pandas==2.2.0
+
+# Environment
+python-dotenv==1.0.1
+
